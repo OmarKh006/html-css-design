@@ -1,0 +1,103 @@
+@import url("https://fonts.google.com/specimen/Outfit");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background-color: hsl(217, 54%, 11%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.5;
+}
+
+.card {
+  background-color: hsl(216, 50%, 16%);
+  border-radius: 10px;
+  padding: 17px;
+  width: 285px;
+}
+
+.card .img-section img {
+  width: 250px;
+  height: 260px;
+  border-radius: 10px;
+}
+
+.info .info-title {
+  color: hsl(0, 0%, 100%);
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.info .info-text {
+  color: hsl(215, 51%, 70%);
+  font-size: 18px;
+}
+
+.data {
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.data .amount {
+  color: hsl(178, 100%, 50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.data .amount img {
+  margin-right: 5px;
+}
+
+.data .time {
+  color: hsl(215, 51%, 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.data .time img {
+  margin-right: 5px;
+}
+
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid hsl(215, 32%, 27%);
+  margin: 1em 0;
+  padding: 0;
+}
+
+.copyright {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.copyright .a-img {
+  width: 25px;
+  height: 25px;
+  border: 1px solid hsl(0, 0%, 100%);
+  border-radius: 100%;
+  margin-right: 8px;
+}
+
+.copyright p {
+  font-size: 13px;
+  color: hsl(215, 51%, 70%);
+}
+
+.copyright strong {
+  color: hsl(0, 0%, 100%);
+  font-weight: 500;
+}
